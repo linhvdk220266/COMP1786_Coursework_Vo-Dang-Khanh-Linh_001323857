@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "637850912161",
+    "project_id": "yogaappadmin-l1nhv0",
+    "storage_bucket": "yogaappadmin-l1nhv0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637850912161:android:f7f34ac832e1478ad977e0",
+        "android_client_info": {
+          "package_name": "com.example.universalyogaadminapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGDAxqtxM00kiaUA0SaigB5-dkrzwIJNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

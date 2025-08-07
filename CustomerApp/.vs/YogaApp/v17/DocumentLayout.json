@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3FBAD0D-CF88-4084-8187-405E79B436D0}|YogaApp\\YogaApp.csproj|d:\\uog\\summer2025\\mobileapp\\yogaapp\\yogaapp\\yogaapp\\services\\firebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3FBAD0D-CF88-4084-8187-405E79B436D0}|YogaApp\\YogaApp.csproj|solutionrelative:yogaapp\\services\\firebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3FBAD0D-CF88-4084-8187-405E79B436D0}|YogaApp\\YogaApp.csproj|d:\\uog\\summer2025\\mobileapp\\yogaapp\\yogaapp\\yogaapp\\viewmodels\\classesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3FBAD0D-CF88-4084-8187-405E79B436D0}|YogaApp\\YogaApp.csproj|solutionrelative:yogaapp\\viewmodels\\classesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3FBAD0D-CF88-4084-8187-405E79B436D0}|YogaApp\\YogaApp.csproj|d:\\uog\\summer2025\\mobileapp\\yogaapp\\yogaapp\\yogaapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C3FBAD0D-CF88-4084-8187-405E79B436D0}|YogaApp\\YogaApp.csproj|solutionrelative:yogaapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3FBAD0D-CF88-4084-8187-405E79B436D0}|YogaApp\\YogaApp.csproj|d:\\uog\\summer2025\\mobileapp\\yogaapp\\yogaapp\\yogaapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3FBAD0D-CF88-4084-8187-405E79B436D0}|YogaApp\\YogaApp.csproj|solutionrelative:yogaapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3FBAD0D-CF88-4084-8187-405E79B436D0}|YogaApp\\YogaApp.csproj|d:\\uog\\summer2025\\mobileapp\\yogaapp\\yogaapp\\yogaapp\\models\\coursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3FBAD0D-CF88-4084-8187-405E79B436D0}|YogaApp\\YogaApp.csproj|solutionrelative:yogaapp\\models\\coursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3FBAD0D-CF88-4084-8187-405E79B436D0}|YogaApp\\YogaApp.csproj|d:\\uog\\summer2025\\mobileapp\\yogaapp\\yogaapp\\yogaapp\\models\\classmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3FBAD0D-CF88-4084-8187-405E79B436D0}|YogaApp\\YogaApp.csproj|solutionrelative:yogaapp\\models\\classmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\YogaApp\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "YogaApp\\MainPage.xaml.cs",
+              "ToolTip": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\YogaApp\\MainPage.xaml.cs",
+              "RelativeToolTip": "YogaApp\\MainPage.xaml.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAA4wA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T09:06:46.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\YogaApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "YogaApp\\MainPage.xaml",
+              "ToolTip": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\YogaApp\\MainPage.xaml",
+              "RelativeToolTip": "YogaApp\\MainPage.xaml",
+              "ViewState": "AQIAABcAAAAAAAAAAAAmwDIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-03T09:06:23.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClassesViewModel.cs",
+              "DocumentMoniker": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\YogaApp\\ViewModels\\ClassesViewModel.cs",
+              "RelativeDocumentMoniker": "YogaApp\\ViewModels\\ClassesViewModel.cs",
+              "ToolTip": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\YogaApp\\ViewModels\\ClassesViewModel.cs",
+              "RelativeToolTip": "YogaApp\\ViewModels\\ClassesViewModel.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAqwCkAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T09:06:03.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FirebaseService.cs",
+              "DocumentMoniker": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\YogaApp\\Services\\FirebaseService.cs",
+              "RelativeDocumentMoniker": "YogaApp\\Services\\FirebaseService.cs",
+              "ToolTip": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\YogaApp\\Services\\FirebaseService.cs",
+              "RelativeToolTip": "YogaApp\\Services\\FirebaseService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T09:05:08.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CourseModel.cs",
+              "DocumentMoniker": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\YogaApp\\Models\\CourseModel.cs",
+              "RelativeDocumentMoniker": "YogaApp\\Models\\CourseModel.cs",
+              "ToolTip": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\YogaApp\\Models\\CourseModel.cs",
+              "RelativeToolTip": "YogaApp\\Models\\CourseModel.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAqwA0AAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T09:04:18.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClassModel.cs",
+              "DocumentMoniker": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\YogaApp\\Models\\ClassModel.cs",
+              "RelativeDocumentMoniker": "YogaApp\\Models\\ClassModel.cs",
+              "ToolTip": "D:\\UoG\\Summer2025\\MobileApp\\YogaApp\\YogaApp\\YogaApp\\Models\\ClassModel.cs",
+              "RelativeToolTip": "YogaApp\\Models\\ClassModel.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwAkAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T09:03:51.553Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

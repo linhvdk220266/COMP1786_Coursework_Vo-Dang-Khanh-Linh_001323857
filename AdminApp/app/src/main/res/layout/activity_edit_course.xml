@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header background -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#66BB6A"
+            android:paddingTop="30sp" />
+
+        <!-- Top header with back button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="#66BB6A"
+            android:padding="16sp">
+
+            <!-- Back Arrow Button -->
+            <ImageButton
+                android:id="@+id/buttonBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_arrow_back"
+                android:contentDescription="Back" />
+
+            <!-- Header Title -->
+            <TextView
+                android:id="@+id/textViewHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16sp"
+                android:text="Edit Course"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Form -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16sp">
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:stretchColumns="1">
+
+                <!-- Day of the Week -->
+                <TableRow>
+                    <TextView
+                        android:text="Day of the week *:"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp"
+                        android:fontFamily="sans-serif" />
+                    <Spinner
+                        android:id="@+id/spinnerDay"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp"
+                        android:textSize="20sp" />
+                </TableRow>
+
+                <!-- Time of Course -->
+                <TableRow>
+                    <TextView
+                        android:text="Time *:"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp" />
+                    <EditText
+                        android:id="@+id/editTextTime"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Select time"
+                        android:focusable="false"
+                        android:clickable="true"
+                        android:background="@android:color/transparent"
+                        android:textSize="20sp"
+                        android:paddingStart="10sp"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp" />
+                </TableRow>
+
+                <!-- Capacity -->
+                <TableRow>
+                    <TextView
+                        android:text="Capacity *:"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp" />
+                    <EditText
+                        android:id="@+id/editTextCapacity"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="e.g. 20"
+                        android:inputType="number"
+                        android:background="@android:color/transparent"
+                        android:textSize="20sp"
+                        android:paddingStart="10sp"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp" />
+                </TableRow>
+
+                <!-- Duration -->
+                <TableRow>
+                    <TextView
+                        android:text="Duration *:"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp" />
+                    <Spinner
+                        android:id="@+id/spinnerDuration"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp"
+                        android:textSize="20sp" />
+                </TableRow>
+
+                <!-- Price -->
+                <TableRow>
+                    <TextView
+                        android:text="Price (£) *:"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp" />
+                    <EditText
+                        android:id="@+id/editTextPrice"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="e.g. 10"
+                        android:inputType="numberDecimal"
+                        android:background="@android:color/transparent"
+                        android:textSize="20sp"
+                        android:paddingStart="10sp"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp" />
+                </TableRow>
+
+                <!-- Type of Class -->
+                <TableRow>
+                    <TextView
+                        android:text="Type of class *:"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp" />
+                    <Spinner
+                        android:id="@+id/spinnerClassType"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp"
+                        android:textSize="20sp" />
+                </TableRow>
+
+                <!-- Description -->
+                <TableRow>
+                    <TextView
+                        android:text="Description:"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp" />
+                    <EditText
+                        android:id="@+id/editTextDescription"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textMultiLine"
+                        android:textSize="20sp"
+                        android:paddingStart="10sp"
+                        android:paddingTop="10sp"
+                        android:paddingBottom="10sp" />
+                </TableRow>
+            </TableLayout>
+
+            <!-- Buttons: Update & Cancel -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="20sp">
+
+                <Button
+                    android:id="@+id/buttonUpdate"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Update"
+                    android:backgroundTint="#6CA6CD"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/buttonCancel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="16sp"
+                    android:text="Cancel"
+                    android:backgroundTint="#F6A55D"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

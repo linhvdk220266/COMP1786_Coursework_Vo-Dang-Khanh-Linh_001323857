@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical"
+android:padding="16sp"
+android:background="#F0F0F0">
+
+<!-- Class name -->
+<TextView
+    android:id="@+id/tvClassName"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Morning Yoga"
+    android:textSize="18sp"
+    android:textStyle="bold"
+    android:textColor="#000000" />
+
+<!-- Teacher name & Date -->
+<TextView
+    android:id="@+id/tvTeacherDate"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Mr. James Thompson - 12/08/2025"
+    android:textSize="14sp"
+    android:textColor="#666666"
+    android:layout_marginTop="2dp" />
+
+</LinearLayout>
+
